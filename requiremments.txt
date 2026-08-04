@@ -5,3 +5,5 @@ python-dotenv
 ipython
 langgraph
 ipykernel
+wikipedia
+arxiv
