@@ -7,3 +7,5 @@ langgraph
 ipykernel
 wikipedia
 arxiv
+langgraph-checkpoint-postgres
+psycopg[binary, pool]
